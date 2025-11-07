@@ -15,7 +15,6 @@ Permissions usage
 - storage / unlimitedStorage: stores local settings (e.g., panel layout, last-used options). Data stays on your device.
 - activeTab / scripting / tabs: injects the tools into the current tab only when you activate the extension.
 - tabCapture: used to capture the visible area only when you explicitly request a screenshot.
-- host permissions (<all_urls>): enable the overlay to work on the pages where you choose to use it; we do not read or export page data.
 
 Data sharing and third parties
 - We do not share data with third parties.
@@ -25,7 +24,7 @@ Security
 - All processing occurs on-device. If we ever change this policy, we will update this document and the Chrome Web Store listing.
 
 Contact
-If you have questions, contact us at: raulrug.r@gmail.com (replace with your preferred support address).
+If you have questions, contact us at: raulrug.r@gmail.com
 
 ---
 
@@ -42,7 +41,6 @@ Uso de permisos
 - storage / unlimitedStorage: guarda ajustes locales (p. ej., diseño del panel, últimas opciones usadas). Los datos permanecen en tu dispositivo.
 - activeTab / scripting / tabs: inyecta las herramientas en la pestaña actual solo cuando activas la extensión.
 - tabCapture: se usa para capturar el área visible solo cuando solicitas una captura explícitamente.
-- host permissions (<all_urls>): permiten que la superposición funcione en las páginas donde decidas usarla; no leemos ni exportamos datos de la página.
 
 Compartición de datos y terceros
 - No compartimos datos con terceros.
